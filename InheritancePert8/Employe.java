@@ -1,4 +1,4 @@
-package Inheritance;
+package InheritancePert8;
 
 class Employe {
     String Nama;

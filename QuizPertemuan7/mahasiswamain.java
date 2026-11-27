@@ -1,4 +1,4 @@
-package Quiz;
+package QuizPertemuan7;
 import java.util.Scanner;
 
 public class mahasiswamain {
@@ -22,6 +22,7 @@ public class mahasiswamain {
         MHS = new Mahasiswa(nim, nama, tugas, UTS, UAS);
         MHS.TampilkanData();
 
+        
         input.close();
     }
 }

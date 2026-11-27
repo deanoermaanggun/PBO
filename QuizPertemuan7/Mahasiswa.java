@@ -1,4 +1,4 @@
-package Quiz;
+package QuizPertemuan7;
 
 public class Mahasiswa {
     private String NIM;
@@ -71,6 +71,7 @@ public class Mahasiswa {
             return "TIDAK LULUS";
         }
     }
+    
     public void TampilkanData(){
         System.out.println("=== HASIL PENILAIAN MAHASISWA ===");
         System.out.println("NIM = " + getNIM());

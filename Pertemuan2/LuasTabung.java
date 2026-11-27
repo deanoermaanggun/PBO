@@ -1,4 +1,5 @@
-package pertemuan1;
+package Pertemuan2;
+
 import java.lang.Math;
 import java.util.Scanner;
 

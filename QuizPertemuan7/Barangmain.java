@@ -1,4 +1,4 @@
-package Quiz;
+package QuizPertemuan7;
 import java.util.Scanner;
 
 public class Barangmain {
@@ -8,7 +8,6 @@ public class Barangmain {
         Barang brg = new Barang ("KD001", "Keyboard", 150000, 5);
 
         int menu;
-
         do{
             System.out.println();
             System.out.println("====MENU TOKO===");

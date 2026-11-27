@@ -1,4 +1,4 @@
-package Quiz;
+package QuizPertemuan7;
 
 public class Buku {
     String Judul;
@@ -18,6 +18,7 @@ public class Buku {
         System.out.println("Penulis = " + Penulis);
         System.out.println("Tahun Terbit = " + TahunTerbit);
     }
+    
     public static void main(String[] args) {
         Buku buku1 = new Buku ("Pemrograman Java", "Andi", "2024");
         Buku buku2 = new Buku ("Dasar Pemrograman", "Budi", "2023");

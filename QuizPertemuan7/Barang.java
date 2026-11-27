@@ -1,4 +1,4 @@
-package Quiz;
+package QuizPertemuan7;
 
 public class Barang {
     private String KodeBarang;
@@ -48,6 +48,7 @@ public class Barang {
             return 0;
         }
     }
+    
     public int JualBarang(int jumlah){
         if(jumlah > 0 && jumlah <= Stok ){
             System.out.println("Pembelian berhasil, Stok Berkurang");

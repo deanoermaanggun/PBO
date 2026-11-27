@@ -1,4 +1,4 @@
-package Inheritance;
+package InheritancePert8;
 import java.util.Scanner;
 
 class Person {
