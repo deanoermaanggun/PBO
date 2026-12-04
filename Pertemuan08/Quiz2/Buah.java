@@ -1,4 +1,4 @@
-package Pertemuan8;
+package Pertemuan8.Quiz2;
 
 class fruits {
     String Nama;
