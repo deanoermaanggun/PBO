@@ -54,7 +54,7 @@ public class DataHewan{
         return BeratBadan;
     }
 
-    public void TampilanHewan(){
+    protected void TampilanHewan(){
         System.out.println();
         System.out.println("====DATA HEWAN====");
         System.out.println("Nama Hewan: " + getNamaHewan());

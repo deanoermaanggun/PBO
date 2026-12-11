@@ -1,4 +1,5 @@
 package SistemPetHotel;
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class PET_HOTEL {
@@ -25,7 +26,7 @@ public class PET_HOTEL {
 
             switch(menu){
                 case 1:
-                    System.out.println("===INPUT DATA PEMILIK===");
+                    System.out.println("=== INPUT DATA PEMILIK ===");
                     System.out.print("Nama Pemilik: ");
                     String namapemilik = input.nextLine();
                     System.out.print("Nomor Handphone: ");
@@ -36,21 +37,56 @@ public class PET_HOTEL {
                     Pemilik.TampilanPemilik();
                     break;
                 case 2:
-                    System.out.println("\n===INPUT DATA HEWAN===");
+                    System.out.println("\n=== INPUT DATA HEWAN ===");
                     System.out.print("Nama Hewan: ");
                     String namahewan = input.nextLine();
-                    System.out.print("Jenis Hewan: ");
-                    String jenishewan = input.nextLine();
-                    System.out.print("Umur Hewan: ");
-                    String umur  = input.nextLine();
-                    System.out.print("Ras Hewan = ");
-                    String ras = input.nextLine();
-                    System.out.print("Jenis Kelamin = ");
-                    String jeniskelamin = input.nextLine();
-                    System.out.print("Berat Badan = ");
-                    double BB = input.nextDouble();
-                    Hewan = new DataHewan(namahewan, jenishewan, umur, ras, jeniskelamin, BB);
-                    Hewan.TampilanHewan();
+                    
+                    System.out.println("Jenis Hewan");
+                    System.out.println("1. Kucing");
+                    System.out.println("2. Anjing");
+                    int jenishewan = 0;
+                    while (true){
+                        System.out.print("Pilih Jenis Hewan: ");
+                        try{
+                            jenishewan = input.nextInt();
+                            input.nextLine();
+                            if (jenishewan == 1 || jenishewan == 2){
+                                break;
+                            }
+                            else{
+                                System.out.println("Pilihan tidak valid!!");
+                            }
+                        }
+                        catch (InputMismatchException e){
+                            System.out.println("Input Harus Berupa Angka!!");
+                            input.nextLine();
+                        }
+                    }
+                        System.out.print("Umur Hewan: ");
+                        String umur  = input.nextLine();
+                        System.out.print("Ras Hewan = ");
+                        String ras = input.nextLine();
+                        System.out.print("Jenis Kelamin = ");
+                        String jeniskelamin = input.nextLine();
+                        System.out.print("Berat Badan/kg = ");
+                        double BB = input.nextDouble();
+                        input.nextLine();
+
+                        if(jenishewan == 1){
+                            System.out.print("Jenis Makanan: ");
+                            String makanan = input.nextLine();
+                            System.out.print("Kebiasaan: ");
+                            String kebiasaan = input.nextLine();
+                            Hewan = new Kucing(namahewan, "Kucing", umur, ras, jeniskelamin, BB, makanan, kebiasaan);
+                        }
+                        else if (jenishewan == 2){
+                            System.out.print("Jenis Makanan: ");
+                            String Makanan = input.nextLine();
+                            System.out.print("Tingkat Aktivitas: ");
+                            String aktivitas = input.nextLine();
+                            Hewan = new Anjing (namahewan, "Anjing", umur, ras, jeniskelamin, BB, Makanan, aktivitas);
+                        }
+                        Hewan.TampilanHewan();
                     break;
                 case 3:
                     System.out.println("===JENIS KAMAR===");
